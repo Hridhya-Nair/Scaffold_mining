@@ -1,13 +1,13 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
-title: "Scaffold mining: K-means clustering and Lipinski filtering of a compound library"
+title: "scaffold mining: K-means clustering and Lipinski filtering of a compound library"
 authors:
   - family-names: "Nair"
     given-names: "Hridhya"
 date-released: "2026-06-23"
 version: "1.0.0"
 license: MIT
-repository-code: "https://github.com/Hridhya-Nair/Scaffold_mining"
+repository-code: "https://github.com/Hridhya-Nair/scaffold_mining"
 abstract: >
   A small, reproducible pipeline for clustering a compound library by
   physicochemical descriptors, filtering for drug-likeness (Lipinski's
