@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Scaffold mining: K-means clustering and Lipinski filtering of a compound library"
+authors:
+  - family-names: "Nair"
+    given-names: "Hridhya"
+date-released: "2026-06-23"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/Hridhya-Nair/Scaffold_mining"
+abstract: >
+  A small, reproducible pipeline for clustering a compound library by
+  physicochemical descriptors, filtering for drug-likeness (Lipinski's
+  rule of five), and extracting individual hits for downstream structural
+  work. Developed as the compound-library mining stage of a Master's
+  research project in computational drug discovery, screening known and
+  investigational EGFR kinase inhibitors and their machine learning-derived
+  derivatives.
+keywords:
+  - cheminformatics
+  - drug discovery
+  - k-means clustering
+  - lipinski rule of five
+  - RDKit
+  - EGFR
